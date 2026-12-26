@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+*.pyc
+images/
+outputs/*
+!outputs/results.csv
