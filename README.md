@@ -43,11 +43,6 @@ The photos used in development are not included, because they show my face.
 - Leave-one-out accuracy (each photo judged by a threshold chosen without it): 100%.
 - The two closest photos are 20.1 deg (good) and 23.3 deg (poor), so the margin is small.
 
-**Held-out test: not yet done.** The real test is photos taken on a different
-day, in a different setting, ideally of other people who agreed to it.
-
-![good example](examples/good_example.jpg) ![poor example](examples/poor_example.jpg)
-
 ## Limitations
 - One person, one room, 15 photos. The result shows the method works on my
   photos, not that it generalises.
